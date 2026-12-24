@@ -1,0 +1,184 @@
+{
+  "@@locale": "ru",
+  "appTitle": "UniPlan",
+  "tabHome": "Главная",
+  "tabTasks": "Задачи",
+  "tabCalendar": "Календарь",
+  "tabProfile": "Профиль",
+  "loginTitle": "Вход",
+  "loginSubtitle": "Дедлайны, задачи и праздники в одном календаре",
+  "registerTitle": "Регистрация",
+  "registerSubtitle": "Задачи сохранятся в аккаунте и откроются на любом телефоне",
+  "email": "Email",
+  "password": "Пароль",
+  "repeatPassword": "Повтори пароль",
+  "showPassword": "Показать пароль",
+  "hidePassword": "Скрыть пароль",
+  "name": "Имя и фамилия",
+  "group": "Группа",
+  "signIn": "Войти",
+  "createAccount": "Создать аккаунт",
+  "noAccount": "Нет аккаунта? Зарегистрироваться",
+  "haveAccount": "Уже есть аккаунт? Войти",
+  "forgotPassword": "Не помнишь пароль?",
+  "resetSent": "Письмо для смены пароля отправлено на {email}",
+  "@resetSent": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "enterEmailFirst": "Сначала введи email",
+  "validationRequired": "Заполни это поле",
+  "validationPasswordsDiffer": "Пароли не совпадают",
+  "validationDeadlinePast": "Этот срок уже прошёл",
+  "errorNetwork": "Нет связи с интернетом. Проверь сеть и повтори",
+  "errorCredentials": "Неверный email или пароль",
+  "errorEmailInUse": "Этот email уже зарегистрирован",
+  "errorInvalidEmail": "Проверь email, например name@mail.kz",
+  "errorWeakPassword": "Пароль должен быть не короче 6 символов",
+  "errorTooManyRequests": "Слишком много попыток. Подожди минуту и повтори",
+  "errorPermission": "Нет доступа к данным. Войди в аккаунт ещё раз",
+  "errorServer": "Сервер не отвечает. Повтори чуть позже",
+  "errorUnknown": "Не получилось. Повтори ещё раз",
+  "retry": "Повторить",
+  "greeting": "Привет, {name}",
+  "@greeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "greetingNoName": "Привет",
+  "weekLoad": "Нагрузка на 7 дней",
+  "deadlinesCount": "{count, plural, =0{Нет дедлайнов} one{{count} дедлайн} few{{count} дедлайна} many{{count} дедлайнов} other{{count} дедлайна}}",
+  "@deadlinesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "progress": "Прогресс",
+  "progressValue": "Сделано {done} из {total}",
+  "@progressValue": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "upcomingDeadlines": "Ближайшие дедлайны",
+  "allTasks": "Все задачи",
+  "noDeadlinesTitle": "Дедлайнов нет",
+  "noDeadlinesText": "Добавь первую задачу, и её срок появится здесь",
+  "active": "Активные",
+  "done": "Сделанные",
+  "searchHint": "Поиск по названию или предмету",
+  "clearSearch": "Очистить поиск",
+  "groupOverdue": "Просрочено",
+  "groupToday": "Сегодня",
+  "groupWeek": "Ближайшие 7 дней",
+  "groupLater": "Позже",
+  "noTasksTitle": "Активных задач нет",
+  "noTasksText": "Добавь задачу кнопкой внизу",
+  "noDoneTitle": "Сделанных задач пока нет",
+  "noDoneText": "Отметь задачу кружком справа, и она перейдёт сюда",
+  "nothingFound": "Ничего не нашлось",
+  "nothingFoundText": "Измени запрос или очисти поиск",
+  "addTask": "Добавить задачу",
+  "newTask": "Новая задача",
+  "editTask": "Изменить задачу",
+  "taskTitle": "Что нужно сделать",
+  "subject": "Предмет",
+  "description": "Описание (необязательно)",
+  "taskType": "Вид работы",
+  "typeHomework": "Домашняя",
+  "typeLab": "Лабораторная",
+  "typeProject": "Проект",
+  "typeExam": "Экзамен",
+  "typeOther": "Другое",
+  "priority": "Важность",
+  "priorityLow": "Низкая",
+  "priorityMedium": "Средняя",
+  "priorityHigh": "Высокая",
+  "deadline": "Срок",
+  "save": "Сохранить",
+  "cancel": "Отмена",
+  "edit": "Изменить",
+  "delete": "Удалить",
+  "deleteTaskTitle": "Удалить задачу?",
+  "deleteTaskText": "«{title}» исчезнет со всех твоих устройств",
+  "@deleteTaskText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "taskDeleted": "Задача удалена",
+  "taskSaved": "Задача сохранена",
+  "undo": "Вернуть",
+  "markDone": "Отметить сделанной",
+  "markActive": "Вернуть в активные",
+  "statusDone": "Сделано",
+  "today": "Сегодня",
+  "tomorrow": "Завтра",
+  "inDays": "{count, plural, one{Через {count} день} few{Через {count} дня} many{Через {count} дней} other{Через {count} дня}}",
+  "@inDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "overdueToday": "Просрочено сегодня",
+  "overdueDays": "{count, plural, one{Просрочено на {count} день} few{Просрочено на {count} дня} many{Просрочено на {count} дней} other{Просрочено на {count} дня}}",
+  "@overdueDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "previousMonth": "Предыдущий месяц",
+  "nextMonth": "Следующий месяц",
+  "noTasksOnDay": "На этот день дедлайнов нет",
+  "holidaysOf": "Праздники Казахстана, {year}",
+  "@holidaysOf": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
+  "holidaysEmpty": "На этот год праздники ещё не опубликованы",
+  "holidaysCached": "Нет сети. Показаны сохранённые данные",
+  "publicHoliday": "Праздничный день",
+  "editProfile": "Изменить профиль",
+  "profileSaved": "Профиль сохранён",
+  "noName": "Имя не указано",
+  "noGroup": "Группа не указана",
+  "settings": "Настройки",
+  "language": "Язык",
+  "theme": "Тема",
+  "themeSystem": "Как в системе",
+  "themeLight": "Светлая",
+  "themeDark": "Тёмная",
+  "reminders": "Напоминать за день до срока",
+  "notifications": "Уведомления",
+  "notificationsOn": "Включены на этом телефоне",
+  "notificationsOff": "Выключены. Разреши их в настройках телефона",
+  "notificationsWaiting": "Подключаем",
+  "copyToken": "Скопировать токен устройства",
+  "tokenCopied": "Токен скопирован",
+  "signOut": "Выйти из аккаунта",
+  "signOutTitle": "Выйти из аккаунта?",
+  "signOutText": "Задачи останутся в аккаунте и вернутся после входа",
+  "reminderTitle": "Завтра дедлайн"
+}
