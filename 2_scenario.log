@@ -1,0 +1,456 @@
+[36m[1mi  emulators:[22m[39m Starting emulators: auth, firestore
+[36m[1mi  emulators:[22m[39m Detected demo project ID "demo-uniplan", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail.
+[33m[1m⚠ [22m[39m It appears you are running in a CI environment. You can avoid downloading the Firestore Emulator repeatedly by caching the /home/runner/.cache/firebase/emulators directory.
+[36m[1mi  firestore:[22m[39m downloading cloud-firestore-emulator-v1.23.0.jar...
+
+[36m[1mi  firestore:[22m[39m Firestore Emulator logging to [1mfirestore-debug.log[22m
+[32m[1m✔  firestore:[22m[39m Firestore Emulator was started in standard edition.
+[32m[1m✔  firestore:[22m[39m Firestore Emulator UI websocket is running on 9150.
+[36m[1mi [22m[39m Running script: [1mflutter drive --driver=test_driver/integration_test.dart --target=integration_test/scenario_test.dart --use-application-binary=build/app/outputs/flutter-apk/app-debug.apk --dart-define=USE_EMULATORS=true[22m
+Resolving dependencies...
+Downloading packages...
+  bloc 9.2.2 (9.2.3 available)
+  equatable 2.1.0 (3.0.0 available)
+  flutter_bloc 9.1.2 (9.1.4 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  petitparser 7.1.0 (7.3.0 available)
+  test_api 0.7.12 (0.7.16 available)
+  xml 7.1.0 (7.2.0 available)
+Got dependencies!
+7 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Installing build/app/outputs/flutter-apk/app-debug.apk...           6.1s
+I/Choreographer( 3877): Skipped 140 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:43425/V1R_eqBNgSo=/
+VMServiceFlutterDriver: Isolate found with number: 4983049818691027
+VMServiceFlutterDriver: Isolate 4983049818691027 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 3877): 00:00 +0: сквозной сценарий
+VMServiceFlutterDriver: Connected to Flutter application.
+I/Choreographer( 3877): Skipped 39 frames!  The application may be doing too much work on its main thread.
+I/Choreographer( 3877): Skipped 43 frames!  The application may be doing too much work on its main thread.
+D/ProfileInstaller( 3877): Installing profile for kz.emir.uniplan
+I/OpenGLRenderer( 3877): Davey! duration=1055ms; Flags=1, FrameTimelineVsyncId=10720, IntendedVsync=75148640488, Vsync=75865307126, InputEventId=0, HandleInputStart=75882033449, AnimationStart=75882037325, PerformTraversalsStart=75882038527, DrawStart=75888597465, FrameDeadline=75165307154, FrameInterval=75870334371, FrameStartTime=16666666, SyncQueued=75889611779, SyncStart=75889892858, IssueDrawCommandsStart=75893055187, SwapBuffers=76006144161, FrameCompleted=76204921457, DequeueBufferDuration=848356, QueueBufferDuration=16889345, GpuCompleted=76203956247, SwapBuffersCompleted=76204921457, DisplayPresentTime=0, CommandSubmissionCompleted=76006144161, 
+D/CompatibilityChangeReporter( 3877): Compat change id reported: 3400644; UID 10192; state: ENABLED
+W/kz.emir.uniplan( 3877): Long monitor contention with owner Firebase Background Thread #3 (3949) at java.lang.Void com.google.firebase.heartbeatinfo.DefaultHeartBeatController.lambda$registerHeartBeat$0$com-google-firebase-heartbeatinfo-DefaultHeartBeatController()(DefaultHeartBeatController.java:71) waiters=0 in java.lang.Void com.google.firebase.heartbeatinfo.DefaultHeartBeatController.lambda$registerHeartBeat$0$com-google-firebase-heartbeatinfo-DefaultHeartBeatController() for 445ms
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+I/kz.emir.uniplan( 3877): NativeAlloc concurrent copying GC freed 40320(2944KB) AllocSpace objects, 11(476KB) LOS objects, 49% free, 3636KB/7272KB, paused 21us,11us total 552.610ms
+D/EGL_emulation( 3877): app_time_stats: avg=1605.37ms min=282.55ms max=5156.07ms count=4
+I/Choreographer( 3877): Skipped 100 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=501.81ms min=104.10ms max=899.52ms count=2
+D/EGL_emulation( 3877): app_time_stats: avg=118.12ms min=89.55ms max=150.59ms count=9
+D/CompatibilityChangeReporter( 3877): Compat change id reported: 236825255; UID 10192; state: ENABLED
+D/EGL_emulation( 3877): app_time_stats: avg=4695.85ms min=1122.54ms max=8269.17ms count=2
+I/ImeTracker( 3877): kz.emir.uniplan:b8e99038: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F....ID 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:1dee2220: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F....ID 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:d1146cc7: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F....ID 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:88791d0: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F....ID 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/EGL_emulation( 3877): app_time_stats: avg=1106.69ms min=1106.69ms max=1106.69ms count=1
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+I/AssistStructure( 3877): Flattened final assist data: 600 bytes, containing 1 windows, 4 views
+I/AssistStructure( 3877): Flattened final assist data: 600 bytes, containing 1 windows, 4 views
+D/EGL_emulation( 3877): app_time_stats: avg=267.41ms min=30.72ms max=760.02ms count=7
+I/FirebaseAuth( 3877): Logging in as student445825367@test.kz with empty reCAPTCHA token
+W/System  ( 3877): Ignoring header X-Firebase-Locale because its value was null.
+I/ImeTracker( 3877): kz.emir.uniplan:a47f3705: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+D/InsetsController( 3877): show(ime(), fromIme=true)
+D/EGL_emulation( 3877): app_time_stats: avg=299.65ms min=93.49ms max=1576.10ms count=8
+D/TrafficStats( 3877): tagSocket(163) with statsTag=0xffffffff, statsUid=-1
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=3266.83ms min=3266.83ms max=3266.83ms count=1
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+E/RecaptchaCallWrapper( 3877): Initial task failed for action RecaptchaAction(action=signInWithPassword)with exception - There is no user record corresponding to this identifier. The user may have been deleted.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ImeTracker( 3877): kz.emir.uniplan:88791d0: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+W/WindowOnBackDispatcher( 3877): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@61578843 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@d1472b7
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=435.97ms min=214.69ms max=551.80ms count=3
+I/OpenGLRenderer( 3877): Davey! duration=844ms; Flags=0, FrameTimelineVsyncId=12997, IntendedVsync=90448639876, Vsync=90798639862, InputEventId=0, HandleInputStart=90802524577, AnimationStart=90802529444, PerformTraversalsStart=90802582904, DrawStart=91211983886, FrameDeadline=90781973196, FrameInterval=90799681955, FrameStartTime=16666666, SyncQueued=91212241601, SyncStart=91226529524, IssueDrawCommandsStart=91226605928, SwapBuffers=91233357654, FrameCompleted=91306940541, DequeueBufferDuration=11417, QueueBufferDuration=437593, GpuCompleted=91300413701, SwapBuffersCompleted=91306940541, DisplayPresentTime=72057628414509170, CommandSubmissionCompleted=91233357654, 
+D/EGL_emulation( 3877): app_time_stats: avg=658.31ms min=176.93ms max=1326.98ms count=3
+I/Choreographer( 3877): Skipped 53 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/OpenGLRenderer( 3877): Davey! duration=979ms; Flags=0, FrameTimelineVsyncId=13097, IntendedVsync=90865306526, Vsync=91748639824, InputEventId=0, HandleInputStart=91751418388, AnimationStart=91751466951, PerformTraversalsStart=91754077467, DrawStart=91754299628, FrameDeadline=91331973174, FrameInterval=91749232226, FrameStartTime=16666666, SyncQueued=91754460658, SyncStart=91754483122, IssueDrawCommandsStart=91754522260, SwapBuffers=91798075175, FrameCompleted=91844972510, DequeueBufferDuration=5829, QueueBufferDuration=578663, GpuCompleted=91844893652, SwapBuffersCompleted=91844972510, DisplayPresentTime=0, CommandSubmissionCompleted=91798075175, 
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ImeTracker( 3877): kz.emir.uniplan:3b8811b3: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 3877): kz.emir.uniplan:a47f3705: onHidden
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=234.80ms min=83.21ms max=538.01ms count=5
+D/EGL_emulation( 3877): app_time_stats: avg=371.44ms min=38.36ms max=801.41ms count=3
+D/EGL_emulation( 3877): app_time_stats: avg=126.46ms min=63.72ms max=174.93ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=119.79ms min=100.98ms max=141.83ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=132.06ms min=101.77ms max=233.53ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=204.34ms min=16.14ms max=701.78ms count=5
+I/ImeTracker( 3877): kz.emir.uniplan:df1a38ac: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:2aa47d2c: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/EGL_emulation( 3877): app_time_stats: avg=218.82ms min=95.98ms max=716.03ms count=6
+I/ImeTracker( 3877): kz.emir.uniplan:ae693e7a: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:903f2057: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:1ed7ace6: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:26ceedb1: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:5f71d596: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:e368bb64: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:5becdb01: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:c9a22cf5: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/FirebaseAuth( 3877): Creating user with student445825367@test.kz with empty reCAPTCHA token
+W/System  ( 3877): Ignoring header X-Firebase-Locale because its value was null.
+I/ImeTracker( 3877): kz.emir.uniplan:5d9bd58c: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/Choreographer( 3877): Skipped 30 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=7351.08ms min=7351.08ms max=7351.08ms count=1
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/OpenGLRenderer( 3877): Davey! duration=708ms; Flags=0, FrameTimelineVsyncId=14396, IntendedVsync=99165306194, Vsync=99665306174, InputEventId=0, HandleInputStart=99680486757, AnimationStart=99680492476, PerformTraversalsStart=99680494529, DrawStart=99690228365, FrameDeadline=99181972860, FrameInterval=99678213745, FrameStartTime=16666666, SyncQueued=99690509875, SyncStart=99690535513, IssueDrawCommandsStart=99690580951, SwapBuffers=99770134364, FrameCompleted=99873403443, DequeueBufferDuration=7060, QueueBufferDuration=368740, GpuCompleted=99873065749, SwapBuffersCompleted=99873403443, DisplayPresentTime=0, CommandSubmissionCompleted=99770134364, 
+D/EGL_emulation( 3877): app_time_stats: avg=287.77ms min=111.74ms max=460.89ms count=5
+I/ImeTracker( 3877): kz.emir.uniplan:2aa47d2c: onShown
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:ae693e7a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:903f2057: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/TrafficStats( 3877): tagSocket(163) with statsTag=0xffffffff, statsUid=-1
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:1ed7ace6: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+W/RemoteInputConnectionImpl( 3877): getTextBeforeCursor on inactive InputConnection
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:26ceedb1: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+W/System  ( 3877): Ignoring header X-Firebase-Locale because its value was null.
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:5f71d596: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/EGL_emulation( 3877): app_time_stats: avg=309.14ms min=217.62ms max=387.56ms count=4
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:e368bb64: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+D/FirebaseAuth( 3877): Notifying id token listeners about user ( MsKaGdpv6K98VZQVFylun5hJzqi9 ).
+D/FirebaseAuth( 3877): Notifying auth state listeners about user ( MsKaGdpv6K98VZQVFylun5hJzqi9 ).
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:c9a22cf5: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/EGL_emulation( 3877): app_time_stats: avg=513.00ms min=163.71ms max=1310.90ms count=4
+E/FrameTracker( 3877): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+I/kz.emir.uniplan( 3877): Background young concurrent copying GC freed 46458(2177KB) AllocSpace objects, 22(1084KB) LOS objects, 40% free, 4316KB/7301KB, paused 1.213ms,129us total 157.250ms
+W/DynamiteModule( 3877): Local module descriptor class for com.google.android.gms.providerinstaller.dynamite not found.
+W/WindowOnBackDispatcher( 3877): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@61578843 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@1dfb23f
+I/DynamiteModule( 3877): Considering local module com.google.android.gms.providerinstaller.dynamite:0 and remote module com.google.android.gms.providerinstaller.dynamite:0
+W/ProviderInstaller( 3877): Failed to load providerinstaller module: No acceptable module com.google.android.gms.providerinstaller.dynamite found. Local version is 0 and remote version is 0.
+D/nativeloader( 3877): Configuring clns-7 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+D/nativeloader( 3877): Configuring clns-8 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=1045.75ms min=82.64ms max=3876.86ms count=4
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/nativeloader( 3877): Configuring clns-9 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+D/ApplicationLoaders( 3877): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+D/ApplicationLoaders( 3877): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+D/nativeloader( 3877): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+D/nativeloader( 3877): Configuring product-clns-10 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+D/nativeloader( 3877): InitVndkspLibrariesProduct: android.hardware.common-V2-ndk.so:android.hardware.common.fmq-V1-ndk.so:android.hardware.graphics.allocator-V2-ndk.so:android.hardware.graphics.common-V4-ndk.so:android.hardware.graphics.common@1.0.so:android.hardware.graphics.common@1.1.so:android.hardware.graphics.common@1.2.so:android.hardware.graphics.composer3-V1-ndk.so:android.hardware.graphics.mapper@2.0.so:android.hardware.graphics.mapper@2.1.so:android.hardware.graphics.mapper@3.0.so:android.hardware.graphics.mapper@4.0.so:android.hardware.renderscript@1.0.so:android.hidl.memory.token@1.0.so:android.hidl.memory@1.0-impl.so:android.hidl.memory@1.0.so:android.hidl.safe_union@1.0.so:libRSCpuRef.so:libRSDriver.so:libRS_internal.so:libbase.so:libbcinfo.so:libblas.so:libc++.so:libcompiler_rt.so:libcutils.so:libdmabufheap.so:libgralloctypes.so:libhardware.so:libhidlbase.so:libhidlmemory.so:libion.so:libjsoncpp.so:liblzma.so:libprocessgroup.so:libunwindstack.so:libutils.so:libutilscallstack.so:libz.so
+W/ProviderInstaller( 3877): Failed to report request stats: java.lang.NoSuchMethodException: com.google.android.gms.common.security.ProviderInstallerImpl.reportRequestStats2 [class android.content.Context, long, long]
+V/NativeCrypto( 3877): Registering com/google/android/gms/org/conscrypt/NativeCrypto's 295 native methods...
+W/kz.emir.uniplan( 3877): Accessing hidden method Ljava/security/spec/ECParameterSpec;->getCurveName()Ljava/lang/String; (unsupported, reflection, allowed)
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ProviderInstaller( 3877): Installed default security provider GmsCore_OpenSSL
+W/kz.emir.uniplan( 3877): Verification of com.google.common.base.CharMatcher com.google.common.base.CharMatcher.breakingWhitespace() took 116.331ms (25.79 bytecodes/s) (1352B approximate peak alloc)
+I/ImeTracker( 3877): kz.emir.uniplan:e134c782: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 3877): kz.emir.uniplan:5d9bd58c: onHidden
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=479.13ms min=295.73ms max=682.37ms count=3
+W/kz.emir.uniplan( 3877): Verification of int io.grpc.Deadline.compareTo(io.grpc.Deadline) took 117.708ms (101.95 bytecodes/s) (1384B approximate peak alloc)
+W/kz.emir.uniplan( 3877): Verification of com.google.common.base.MoreObjects$ToStringHelper$UnconditionalValueHolder com.google.common.base.MoreObjects$ToStringHelper.addUnconditionalHolder() took 149.878ms (86.74 bytecodes/s) (1664B approximate peak alloc)
+D/EGL_emulation( 3877): app_time_stats: avg=645.78ms min=219.68ms max=1071.89ms count=2
+D/TrafficStats( 3877): tagSocket(127) with statsTag=0xffffffff, statsUid=-1
+D/EGL_emulation( 3877): app_time_stats: avg=171.28ms min=114.02ms max=371.06ms count=7
+D/EGL_emulation( 3877): app_time_stats: avg=139.91ms min=89.16ms max=364.57ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=143.73ms min=107.76ms max=304.12ms count=7
+D/EGL_emulation( 3877): app_time_stats: avg=1504.00ms min=114.55ms max=5443.88ms count=4
+E/FrameTracker( 3877): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@kz.emir.uniplan>
+D/EGL_emulation( 3877): app_time_stats: avg=122.86ms min=68.70ms max=291.39ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=115.99ms min=97.99ms max=132.97ms count=9
+W/WindowOnBackDispatcher( 3877): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 3877): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+I/ImeTracker( 3877): kz.emir.uniplan:dca6376f: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:bc0ac9f8: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/EGL_emulation( 3877): app_time_stats: avg=136.07ms min=106.34ms max=224.18ms count=8
+D/InsetsController( 3877): show(ime(), fromIme=true)
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:bc0ac9f8: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=3212.82ms min=3212.82ms max=3212.82ms count=1
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ImeTracker( 3877): kz.emir.uniplan:dca6376f: onShown
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=234.51ms min=114.68ms max=373.06ms count=5
+I/ImeTracker( 3877): kz.emir.uniplan:b1c72ba4: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:b1c72ba4: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+I/ImeTracker( 3877): kz.emir.uniplan:c2549a06: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:170eb58b: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:86614191: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:c2549a06: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+W/WindowOnBackDispatcher( 3877): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@61578843 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@9df65ac
+D/EGL_emulation( 3877): app_time_stats: avg=300.66ms min=54.77ms max=1417.90ms count=6
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ImeTracker( 3877): kz.emir.uniplan:747975e5: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 3877): kz.emir.uniplan:86614191: onHidden
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=366.77ms min=162.92ms max=1324.39ms count=6
+E/FrameTracker( 3877): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+D/EGL_emulation( 3877): app_time_stats: avg=192.45ms min=27.00ms max=365.31ms count=6
+D/CompatibilityChangeReporter( 3877): Compat change id reported: 160794467; UID 10192; state: ENABLED
+D/EGL_emulation( 3877): app_time_stats: avg=241.94ms min=40.59ms max=990.10ms count=8
+D/EGL_emulation( 3877): app_time_stats: avg=148.70ms min=73.93ms max=264.29ms count=7
+D/EGL_emulation( 3877): app_time_stats: avg=116.73ms min=108.46ms max=126.16ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=1086.68ms min=43.57ms max=7067.96ms count=7
+D/EGL_emulation( 3877): app_time_stats: avg=303.68ms min=111.84ms max=1046.17ms count=5
+D/EGL_emulation( 3877): app_time_stats: avg=160.85ms min=102.21ms max=412.72ms count=7
+E/FrameTracker( 3877): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@kz.emir.uniplan>
+W/WindowOnBackDispatcher( 3877): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 3877): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 3877): app_time_stats: avg=153.35ms min=105.60ms max=321.37ms count=7
+D/EGL_emulation( 3877): app_time_stats: avg=107.80ms min=46.69ms max=136.05ms count=10
+E/FrameTracker( 3877): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+D/EGL_emulation( 3877): app_time_stats: avg=118.57ms min=108.39ms max=137.74ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=122.39ms min=33.72ms max=229.94ms count=9
+I/ImeTracker( 3877): kz.emir.uniplan:6ae27e40: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:8c9ecbde: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:d11c1ef5: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 3877): getSurroundingText on inactive InputConnection
+W/RemoteInputConnectionImpl( 3877): getTextBeforeCursor on inactive InputConnection
+D/InsetsController( 3877): show(ime(), fromIme=true)
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=6499.84ms min=6499.84ms max=6499.84ms count=1
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+W/WindowOnBackDispatcher( 3877): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@61578843 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@aec960
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ImeTracker( 3877): kz.emir.uniplan:8c9ecbde: onCancelled at PHASE_CLIENT_ANIMATION_CANCEL
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=433.45ms min=68.52ms max=1421.15ms count=4
+I/Choreographer( 3877): Skipped 39 frames!  The application may be doing too much work on its main thread.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/OpenGLRenderer( 3877): Davey! duration=715ms; Flags=0, FrameTimelineVsyncId=20077, IntendedVsync=129531971646, Vsync=130181971620, InputEventId=0, HandleInputStart=130188374334, AnimationStart=130188441384, PerformTraversalsStart=130194595628, DrawStart=130195264326, FrameDeadline=129731971638, FrameInterval=130182955577, FrameStartTime=16666666, SyncQueued=130195445166, SyncStart=130195494059, IssueDrawCommandsStart=130195536512, SwapBuffers=130199920795, FrameCompleted=130247968201, DequeueBufferDuration=5358, QueueBufferDuration=328430, GpuCompleted=130246642843, SwapBuffersCompleted=130247968201, DisplayPresentTime=0, CommandSubmissionCompleted=130199920795, 
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=145.19ms min=40.69ms max=541.05ms count=7
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ImeTracker( 3877): kz.emir.uniplan:7d1ca7cb: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 3877): kz.emir.uniplan:d11c1ef5: onHidden
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=507.38ms min=255.40ms max=759.36ms count=2
+D/EGL_emulation( 3877): app_time_stats: avg=116.36ms min=102.74ms max=126.22ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=308.93ms min=128.72ms max=537.29ms count=4
+D/EGL_emulation( 3877): app_time_stats: avg=137.49ms min=97.43ms max=212.03ms count=8
+D/EGL_emulation( 3877): app_time_stats: avg=117.02ms min=107.13ms max=126.30ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=419.58ms min=113.11ms max=1027.50ms count=3
+D/EGL_emulation( 3877): app_time_stats: avg=1574.89ms min=31.25ms max=5818.70ms count=4
+D/EGL_emulation( 3877): app_time_stats: avg=212.04ms min=98.54ms max=589.40ms count=5
+D/EGL_emulation( 3877): app_time_stats: avg=130.84ms min=106.88ms max=197.20ms count=8
+D/EGL_emulation( 3877): app_time_stats: avg=149.83ms min=37.50ms max=452.88ms count=7
+D/EGL_emulation( 3877): app_time_stats: avg=115.40ms min=98.36ms max=131.19ms count=9
+E/FrameTracker( 3877): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed App frame:UNKNOWN: 328, 20077, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed SF frame:UNKNOWN: 80, 20261, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed App frame:UNKNOWN: 74, 20269, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed SF frame:UNKNOWN: 74, 20269, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed App frame:UNKNOWN: 74, 20290, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed SF frame:UNKNOWN: 74, 20290, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed App frame:UNKNOWN: 74, 20305, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed SF frame:UNKNOWN: 74, 20305, 0, CUJ=J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+V/PerfettoTrigger( 3877): Not triggering com.android.telemetry.interaction-jank-monitor-69 - not enough time since last trigger
+D/EGL_emulation( 3877): app_time_stats: avg=118.39ms min=80.05ms max=162.48ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=100.53ms min=16.25ms max=144.50ms count=10
+D/EGL_emulation( 3877): app_time_stats: avg=170.65ms min=62.92ms max=362.73ms count=6
+D/EGL_emulation( 3877): app_time_stats: avg=124.76ms min=106.35ms max=194.11ms count=8
+D/EGL_emulation( 3877): app_time_stats: avg=110.45ms min=52.67ms max=125.23ms count=10
+D/EGL_emulation( 3877): app_time_stats: avg=121.71ms min=108.61ms max=170.46ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=100.56ms min=30.57ms max=180.47ms count=10
+D/EGL_emulation( 3877): app_time_stats: avg=115.76ms min=108.26ms max=130.38ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=136.95ms min=32.79ms max=369.41ms count=8
+D/EGL_emulation( 3877): app_time_stats: avg=127.12ms min=104.52ms max=186.86ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=117.62ms min=104.56ms max=137.79ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=100.44ms min=25.57ms max=149.56ms count=10
+D/EGL_emulation( 3877): app_time_stats: avg=117.10ms min=108.61ms max=123.69ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=115.24ms min=109.51ms max=120.68ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=1020.09ms min=1020.09ms max=1020.09ms count=1
+D/EGL_emulation( 3877): app_time_stats: avg=19978.56ms min=19978.56ms max=19978.56ms count=1
+D/EGL_emulation( 3877): app_time_stats: avg=152.26ms min=104.71ms max=377.18ms count=7
+D/EGL_emulation( 3877): app_time_stats: avg=97.15ms min=25.20ms max=169.11ms count=11
+D/EGL_emulation( 3877): app_time_stats: avg=118.71ms min=87.06ms max=167.01ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=161.30ms min=51.08ms max=436.30ms count=8
+D/EGL_emulation( 3877): app_time_stats: avg=98.79ms min=26.00ms max=264.18ms count=11
+D/EGL_emulation( 3877): app_time_stats: avg=116.53ms min=34.19ms max=275.54ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=116.59ms min=110.30ms max=121.83ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=108.65ms min=42.68ms max=224.26ms count=10
+D/EGL_emulation( 3877): app_time_stats: avg=116.67ms min=111.00ms max=124.91ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=116.44ms min=109.64ms max=123.67ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=116.01ms min=106.23ms max=126.88ms count=9
+W/WindowOnBackDispatcher( 3877): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 3877): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 3877): app_time_stats: avg=118.31ms min=35.21ms max=161.65ms count=9
+I/ImeTracker( 3877): kz.emir.uniplan:628d07e4: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:fbed17a0: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+D/InsetsController( 3877): show(ime(), fromIme=true)
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:fbed17a0: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=13951.37ms min=13951.37ms max=13951.37ms count=1
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=188.72ms min=70.27ms max=416.72ms count=7
+I/ImeTracker( 3877): kz.emir.uniplan:628d07e4: onShown
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=180.71ms min=103.41ms max=353.73ms count=6
+I/ImeTracker( 3877): kz.emir.uniplan:2c6587ae: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+D/EGL_emulation( 3877): app_time_stats: avg=177.96ms min=60.47ms max=400.70ms count=7
+W/WindowOnBackDispatcher( 3877): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@61578843 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@8cbed27
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=450.04ms min=30.48ms max=2165.21ms count=6
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ImeTracker( 3877): kz.emir.uniplan:c425bb91: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 3877): kz.emir.uniplan:2c6587ae: onHidden
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=222.12ms min=99.24ms max=445.49ms count=5
+D/EGL_emulation( 3877): app_time_stats: avg=118.24ms min=74.21ms max=184.65ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=695.09ms min=29.60ms max=2975.37ms count=5
+D/EGL_emulation( 3877): app_time_stats: avg=347.46ms min=108.45ms max=1043.34ms count=4
+D/EGL_emulation( 3877): app_time_stats: avg=149.48ms min=98.58ms max=357.48ms count=7
+W/WindowOnBackDispatcher( 3877): OnBackInvokedCallback is not enabled for the application.
+W/WindowOnBackDispatcher( 3877): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+D/EGL_emulation( 3877): app_time_stats: avg=96.11ms min=40.00ms max=129.94ms count=11
+D/EGL_emulation( 3877): app_time_stats: avg=117.29ms min=112.88ms max=127.77ms count=9
+D/FirebaseAuth( 3877): Notifying id token listeners about a sign-out event.
+D/FirebaseAuth( 3877): Notifying auth state listeners about a sign-out event.
+W/Firestore( 3877): (27.3.0) [Firestore]: Listen for QueryWrapper(query=Query(target=Query(users/MsKaGdpv6K98VZQVFylun5hJzqi9/tasks order by deadline, __name__);limitType=LIMIT_TO_FIRST)) failed: Status{code=PERMISSION_DENIED, description=
+W/Firestore( 3877): false for 'list' @ L26, cause=null}
+W/Firestore( 3877): (27.3.0) [Firestore]: Listen for QueryWrapper(query=Query(target=Query(users/MsKaGdpv6K98VZQVFylun5hJzqi9 order by __name__);limitType=LIMIT_TO_FIRST)) failed: Status{code=PERMISSION_DENIED, description=
+W/Firestore( 3877): false for 'get' @ L23, cause=null}
+D/EGL_emulation( 3877): app_time_stats: avg=140.60ms min=107.21ms max=340.62ms count=9
+E/FrameTracker( 3877): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@1@kz.emir.uniplan>
+D/EGL_emulation( 3877): app_time_stats: avg=115.76ms min=15.60ms max=261.77ms count=9
+D/EGL_emulation( 3877): app_time_stats: avg=116.14ms min=110.33ms max=117.83ms count=9
+I/ImeTracker( 3877): kz.emir.uniplan:1c68e2ff: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:e3a89bbd: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 3877): Flattened final assist data: 576 bytes, containing 1 windows, 4 views
+I/ImeTracker( 3877): kz.emir.uniplan:b85a5448: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/ImeTracker( 3877): kz.emir.uniplan:6880534d: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+D/InputMethodManager( 3877): showSoftInput() view=io.flutter.embedding.android.FlutterView{4e5dd5c VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+I/AssistStructure( 3877): Flattened final assist data: 600 bytes, containing 1 windows, 4 views
+D/InsetsController( 3877): show(ime(), fromIme=true)
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=7249.82ms min=7249.82ms max=7249.82ms count=1
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:e3a89bbd: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=155.46ms min=43.03ms max=301.80ms count=7
+E/FrameTracker( 3877): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@1@kz.emir.uniplan>
+I/ImeTracker( 3877): kz.emir.uniplan:1c68e2ff: onShown
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:b85a5448: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/InsetsController( 3877): show(ime(), fromIme=true)
+I/ImeTracker( 3877): kz.emir.uniplan:6880534d: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+D/EGL_emulation( 3877): app_time_stats: avg=191.31ms min=62.66ms max=358.42ms count=6
+I/FirebaseAuth( 3877): Logging in as student445825367@test.kz with empty reCAPTCHA token
+W/System  ( 3877): Ignoring header X-Firebase-Locale because its value was null.
+I/ImeTracker( 3877): kz.emir.uniplan:36714f71: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+W/WindowOnBackDispatcher( 3877): sendCancelIfRunning: isInProgress=falsecallback=ImeCallback=ImeOnBackInvokedCallback@61578843 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@88c7778
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=466.29ms min=26.81ms max=1921.90ms count=5
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/EGL_emulation( 3877): app_time_stats: avg=204.66ms min=38.18ms max=397.46ms count=5
+W/FrameTracker( 3877): Missed App frame:UNKNOWN: 88, 27741, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed SF frame:UNKNOWN: 88, 27741, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed SF frame:UNKNOWN: 66, 27770, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed App frame:UNKNOWN: 74, 27794, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@kz.emir.uniplan>
+W/FrameTracker( 3877): Missed SF frame:UNKNOWN: 74, 27794, 0, CUJ=J<IME_INSETS_ANIMATION::0@1@kz.emir.uniplan>
+V/PerfettoTrigger( 3877): Not triggering com.android.telemetry.interaction-jank-monitor-69 - not enough time since last trigger
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+I/ImeTracker( 3877): kz.emir.uniplan:ed204ceb: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+I/ImeTracker( 3877): kz.emir.uniplan:36714f71: onHidden
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/FlutterJNI( 3877): Sending viewport metrics to the engine.
+D/TrafficStats( 3877): tagSocket(163) with statsTag=0xffffffff, statsUid=-1
+W/System  ( 3877): Ignoring header X-Firebase-Locale because its value was null.
+D/FirebaseAuth( 3877): Notifying id token listeners about user ( MsKaGdpv6K98VZQVFylun5hJzqi9 ).
+D/FirebaseAuth( 3877): Notifying auth state listeners about user ( MsKaGdpv6K98VZQVFylun5hJzqi9 ).
+D/EGL_emulation( 3877): app_time_stats: avg=217.56ms min=42.05ms max=812.67ms count=8
+D/EGL_emulation( 3877): app_time_stats: avg=143.76ms min=110.03ms max=286.85ms count=7
+I/flutter ( 3877): 01:55 +1: (tearDownAll)
+D/EGL_emulation( 3877): app_time_stats: avg=745.41ms min=97.81ms max=3116.35ms count=5
+I/flutter ( 3877): 01:55 +2: All tests passed!
+All tests passed.
+[32m[1m✔ [22m[39m Script exited successfully (code 0)
+[36m[1mi  emulators:[22m[39m Shutting down emulators.
+[36m[1mi  firestore:[22m[39m Stopping Firestore Emulator
+[36m[1mi  auth:[22m[39m Stopping Authentication Emulator
+[36m[1mi  hub:[22m[39m Stopping emulator hub
+[36m[1mi  logging:[22m[39m Stopping Logging Emulator
