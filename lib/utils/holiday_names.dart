@@ -20,13 +20,18 @@ const _russianNames = {
 };
 
 String holidayName(Holiday holiday, String languageCode) {
+  final month = '${holiday.date.month}'.padLeft(2, '0');
+  final day = '${holiday.date.day}'.padLeft(2, '0');
+  final key = '$month-$day';
+
   switch (languageCode) {
     case 'kk':
-      return holiday.localName;
+      // В API это название обрывается на середине.
+      return key == '05-01'
+          ? 'Қазақстан халқының бірлігі мерекесі'
+          : holiday.localName;
     case 'ru':
-      final month = '${holiday.date.month}'.padLeft(2, '0');
-      final day = '${holiday.date.day}'.padLeft(2, '0');
-      return _russianNames['$month-$day'] ?? holiday.localName;
+      return _russianNames[key] ?? holiday.localName;
     default:
       return holiday.name;
   }

@@ -13,15 +13,11 @@ import 'tasks_state.dart';
 /// Главная бизнес-функция: задачи и дедлайны.
 class TasksCubit extends Cubit<TasksState> {
   TasksCubit({
-    required TasksRepository tasks,
-    required SettingsRepository settings,
-    required NotificationService notifications,
-    required String userId,
-  }) : _tasks = tasks,
-       _settings = settings,
-       _notifications = notifications,
-       _userId = userId,
-       super(TasksState(showDone: settings.loadShowDone())) {
+    required this._tasks,
+    required this._settings,
+    required this._notifications,
+    required this._userId,
+  }) : super(TasksState(showDone: _settings.loadShowDone())) {
     load();
   }
 

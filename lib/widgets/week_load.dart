@@ -35,10 +35,14 @@ class WeekLoad extends StatelessWidget {
                       style: theme.textTheme.titleMedium,
                     ),
                   ),
-                  Text(
-                    l10n.deadlinesCount(total),
-                    style: theme.textTheme.bodyMedium?.copyWith(
-                      color: theme.colorScheme.onSurfaceVariant,
+                  const SizedBox(width: 12),
+                  Flexible(
+                    child: Text(
+                      l10n.deadlinesCount(total),
+                      textAlign: TextAlign.end,
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        color: theme.colorScheme.onSurfaceVariant,
+                      ),
                     ),
                   ),
                 ],
@@ -86,7 +90,7 @@ class _DayColumn extends StatelessWidget {
 
     // Три дедлайна в день — уже тяжело, подсвечиваем тёплым цветом.
     final sheetColor = count >= 3
-        ? context.urgencyColors.today
+        ? context.urgencyColors.accent
         : colors.primary;
 
     return Semantics(

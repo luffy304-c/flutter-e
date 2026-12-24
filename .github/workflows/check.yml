@@ -40,6 +40,7 @@ jobs:
             flutter pub get
             dart run build_runner build --delete-conflicting-outputs
             flutter gen-l10n
+            dart format lib test integration_test test_driver
           } 2>&1 | tee out/1_setup.log
 
       - name: Анализ
@@ -80,6 +81,7 @@ jobs:
           cp pubspec.lock out/ || true
           mkdir -p out/generated
           cp lib/models/*.g.dart lib/services/*.g.dart out/generated/ || true
+          git diff > out/format.patch
           cd out
           git init -q -b ci-results
           git config user.name "github-actions[bot]"

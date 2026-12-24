@@ -4,6 +4,7 @@ library;
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:uniplan/models/holiday.dart';
@@ -134,10 +135,15 @@ void main() {
 
   Future<void> shoot(WidgetTester tester, String name) async {
     await tester.pumpAndSettle();
+    // Тесты рисуют тени чёрной рамкой, для снимков включаем настоящие.
+    debugDisableShadows = false;
+    await tester.binding.reassembleApplication();
+    await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
       matchesGoldenFile('images/$name.png'),
     );
+    debugDisableShadows = true;
   }
 
   Future<void> openTab(WidgetTester tester, int index) async {

@@ -185,9 +185,11 @@ class _GroupTitle extends StatelessWidget {
       padding: const EdgeInsets.fromLTRB(4, 16, 4, 10),
       child: Row(
         children: [
-          Text(
-            urgency.label(AppLocalizations.of(context)),
-            style: style?.copyWith(color: context.urgencyColors.of(urgency)),
+          Flexible(
+            child: Text(
+              urgency.label(AppLocalizations.of(context)),
+              style: style?.copyWith(color: context.urgencyColors.of(urgency)),
+            ),
           ),
           const SizedBox(width: 8),
           Text(

@@ -101,9 +101,11 @@ class _AuthScreenState extends State<AuthScreen> {
                 return Form(
                   key: _formKey,
                   child: AutofillGroup(
-                    child: ListView(
+                    child: SingleChildScrollView(
                       padding: const EdgeInsets.fromLTRB(24, 16, 24, 24),
-                      children: [
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.stretch,
+                        children: [
                         Row(
                           children: [
                             ClipRRect(
@@ -154,7 +156,8 @@ class _AuthScreenState extends State<AuthScreen> {
                             onPressed: state.isBusy ? null : _resetPassword,
                             child: Text(l10n.forgotPassword),
                           ),
-                      ],
+                        ],
+                      ),
                     ),
                   ),
                 );

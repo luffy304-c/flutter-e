@@ -11,6 +11,7 @@ class UrgencyColors extends ThemeExtension<UrgencyColors> {
     required this.week,
     required this.later,
     required this.done,
+    required this.accent,
   });
 
   final Color overdue;
@@ -19,12 +20,16 @@ class UrgencyColors extends ThemeExtension<UrgencyColors> {
   final Color later;
   final Color done;
 
+  /// Для фигур, а не для текста: перегруженный день на главной.
+  final Color accent;
+
   static const light = UrgencyColors(
     overdue: Color(0xFFB3352B),
     today: Color(0xFF9A5B00),
     week: Color(0xFF0B6E84),
     later: Color(0xFF52667A),
     done: Color(0xFF2B7A4B),
+    accent: Color(0xFFD68312),
   );
 
   static const dark = UrgencyColors(
@@ -33,6 +38,7 @@ class UrgencyColors extends ThemeExtension<UrgencyColors> {
     week: Color(0xFF6CCBE0),
     later: Color(0xFFA9B9C9),
     done: Color(0xFF82D3A2),
+    accent: Color(0xFFF5BC62),
   );
 
   Color of(Urgency urgency) {
@@ -57,6 +63,7 @@ class UrgencyColors extends ThemeExtension<UrgencyColors> {
       week: Color.lerp(week, other.week, t)!,
       later: Color.lerp(later, other.later, t)!,
       done: Color.lerp(done, other.done, t)!,
+      accent: Color.lerp(accent, other.accent, t)!,
     );
   }
 }
@@ -136,8 +143,12 @@ abstract final class AppTheme {
           letterSpacing: -0.3,
         ),
         titleLarge: base.textTheme.titleLarge?.copyWith(
+          fontSize: 20,
           fontWeight: FontWeight.w700,
         ),
+        // У Onest буквы и так стоят свободно, лишний интервал не нужен.
+        bodyLarge: base.textTheme.bodyLarge?.copyWith(letterSpacing: 0),
+        bodyMedium: base.textTheme.bodyMedium?.copyWith(letterSpacing: 0),
         titleMedium: base.textTheme.titleMedium?.copyWith(
           fontWeight: FontWeight.w600,
         ),
@@ -191,6 +202,24 @@ abstract final class AppTheme {
         style: buttonStyle.copyWith(
           side: WidgetStatePropertyAll(
             BorderSide(color: colors.outlineVariant),
+          ),
+        ),
+      ),
+      segmentedButtonTheme: SegmentedButtonThemeData(
+        style: ButtonStyle(
+          side: WidgetStatePropertyAll(BorderSide(color: colors.outlineVariant)),
+          backgroundColor: WidgetStateProperty.resolveWith(
+            (states) => states.contains(WidgetState.selected)
+                ? colors.primary
+                : colors.surfaceContainerLowest,
+          ),
+          foregroundColor: WidgetStateProperty.resolveWith(
+            (states) => states.contains(WidgetState.selected)
+                ? colors.onPrimary
+                : colors.onSurface,
+          ),
+          padding: const WidgetStatePropertyAll(
+            EdgeInsets.symmetric(horizontal: 8),
           ),
         ),
       ),

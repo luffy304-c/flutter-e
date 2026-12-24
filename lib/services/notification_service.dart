@@ -59,7 +59,10 @@ class FirebaseNotificationService implements NotificationService {
   @override
   Stream<String> get openedTaskIds => _openedTaskIds.stream;
 
+  // В firebase_messaging 17 токены помечены устаревшими, но именно токен
+  // принимает консоль Firebase для тестовой отправки.
   @override
+  // ignore: deprecated_member_use
   Stream<String> get tokenChanges => _messaging.onTokenRefresh;
 
   @override
@@ -128,6 +131,7 @@ class FirebaseNotificationService implements NotificationService {
   }
 
   @override
+  // ignore: deprecated_member_use
   Future<String?> getToken() => _messaging.getToken();
 
   @override

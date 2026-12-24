@@ -152,9 +152,13 @@ class _TaskFormScreenState extends State<TaskFormScreen> {
       ),
       body: Form(
         key: _formKey,
-        child: ListView(
+        // Не ListView: он убирает из памяти поля, уехавшие за экран,
+        // и проверка формы их пропускает.
+        child: SingleChildScrollView(
           padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
-          children: [
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
             TextFormField(
               controller: _title,
               autofocus: widget.task == null,
@@ -264,7 +268,8 @@ class _TaskFormScreenState extends State<TaskFormScreen> {
             ),
             const SizedBox(height: 24),
             BusyButton(label: l10n.save, isBusy: _isSaving, onPressed: _save),
-          ],
+            ],
+          ),
         ),
       ),
     );

@@ -8,9 +8,8 @@ import '../../utils/app_failure.dart';
 import 'profile_state.dart';
 
 class ProfileCubit extends Cubit<ProfileState> {
-  ProfileCubit(this._repository, {required String userId})
-    : _userId = userId,
-      super(const ProfileState()) {
+  ProfileCubit(this._repository, {required this._userId})
+    : super(const ProfileState()) {
     load();
   }
 

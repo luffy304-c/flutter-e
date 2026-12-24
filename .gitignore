@@ -52,3 +52,4 @@ app.*.map.json
 firebase-debug.log
 firestore-debug.log
 .firebaserc
+/out/
