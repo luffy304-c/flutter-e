@@ -1,0 +1,37 @@
+Flutter 3.47.9 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision c197ca5199 (8 weeks ago) • 2026-10-29 10:10:20 -0400
+Engine • hash 9e025265bef30b838c0c1b68cad19decf97048f2 (revision 89c39edfdf) (1 months ago) • 2026-10-27 19:51:20.000Z
+Tools • Dart 3.13.7 • DevTools 2.60.0
+Resolving dependencies...
+Downloading packages...
+  bloc 9.2.2 (9.2.3 available)
+  equatable 2.1.0 (3.0.0 available)
+  flutter_bloc 9.1.2 (9.1.4 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  petitparser 7.1.0 (7.3.0 available)
+  test_api 0.7.12 (0.7.16 available)
+  xml 7.1.0 (7.2.0 available)
+Got dependencies!
+7 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Upgrading analysis_options.yaml to exclude build and platform directories.
+  compiling builders/aot
+  24s compiling builders/aot
+W These options have been removed and were ignored: --delete-conflicting-outputs
+  0s retrofit_generator on 64 inputs; integration_test/scenario_test.dart
+  1s retrofit_generator on 64 inputs: 1 no-op; lib/app.dart
+  5s retrofit_generator on 64 inputs: 1 output, 42 no-op; spent 3s analyzing; lib/utils/deadline.dart
+  6s retrofit_generator on 64 inputs: 1 output, 60 no-op; spent 4s analyzing, 1s resolving; test/unit/cubits_test.dart
+  6s retrofit_generator on 64 inputs: 1 output, 63 no-op; spent 4s analyzing, 1s resolving
+  0s json_serializable on 64 inputs; integration_test/scenario_test.dart
+W json_serializable on lib/models/holiday.dart:
+  The version constraint "^4.9.0" on json_annotation allows versions before 4.12.0 which is not allowed.
+  0s json_serializable on 64 inputs: 1 output, 63 no-op
+  0s source_gen:combining_builder on 64 inputs; integration_test/scenario_test.dart
+  0s source_gen:combining_builder on 64 inputs: 2 output, 62 no-op
+  Built with build_runner/aot in 30s; wrote 4 outputs.
+Because l10n.yaml exists, the options defined there will be used instead.
+To use the command line arguments, delete the l10n.yaml file in the Flutter project.
+
+
+Formatted 67 files (0 changed) in 0.15 seconds.

@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Thu, 24 Dec 2026 10:50:30 GMT
+content-type: application/json; charset=utf-8
+alt-svc: h3=":443"; ma=86400
+api-supported-versions: 3.0
+cache-control: public,max-age=604800
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3ANcvABDsvd1x%2FvGZh1iSLtVquF2JNyWNlvpKlEmQnWwg7SVoK0e8mPnhBcLchwLE7KI6LrTknPSfF0lLsmI4gav0MYzIwEvHCL6lb%2BiOA9R5C8qbZoOJHhowPTzijxlBx"}]}
+content-security-policy: default-src https: data: 'unsafe-inline' 'unsafe-eval'
+permissions-policy: camera=(), microphone=(), geolocation=(), payment=()
+referrer-policy: strict-origin-when-cross-origin
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+vary: Accept-Encoding
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+age: 542973
+last-modified: Fri, 18 Dec 2026 04:01:07 GMT
+cf-cache-status: HIT
+server: cloudflare
+cf-ray: a6ef0ba5199aff32-MSP
+
+[{"date":"2026-01-01","localName":"Жаңа жыл","name":"New Year's Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-01-02","localName":"Жаңа жыл","name":"New Year's Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-03-08","localName":"Халықаралық әйелдер күні","name":"International Women's Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-03-21","localName":"Наурыз мейрамы","name":"Nauryz Meyramy","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-03-22","localName":"Наурыз мейрамы","name":"Nauryz Meyramy","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-03-23","localName":"Наурыз мейрамы","name":"Nauryz Meyramy","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-05-01","localName":"Қазақстан халқының","name":"Kazakhstan People's Unity Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-05-07","localName":"Отан Қорғаушы күні","name":"Defender of the Fatherland Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-05-09","localName":"Жеңіс күні","name":"Great Patriotic War Against Fascism Victory Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-07-06","localName":"Астана күні","name":"Capital City Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-08-30","localName":"Конституция күні","name":"Constitution Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-10-25","localName":"Республика күні","name":"Republic Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]},{"date":"2026-12-16","localName":"Тәуелсіздік күні","name":"Independence Day","countryCode":"KZ","fixed":false,"global":true,"counties":null,"launchYear":null,"types":["Public"]}]

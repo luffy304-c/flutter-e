@@ -1,0 +1,48 @@
+Resolving dependencies...
+Downloading packages...
+  bloc 9.2.2 (9.2.3 available)
+  equatable 2.1.0 (3.0.0 available)
+  flutter_bloc 9.1.2 (9.1.4 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  petitparser 7.1.0 (7.3.0 available)
+  test_api 0.7.12 (0.7.16 available)
+  xml 7.1.0 (7.2.0 available)
+Got dependencies!
+7 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+00:00 +0: loading /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart
+00:00 +0: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Вход без сохранённой сессии пользователь не вошёл
+00:00 +1: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Вход неверный пароль даёт понятную ошибку
+00:00 +2: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Вход регистрация сохраняет имя и группу
+00:00 +3: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Вход выход удаляет токен телефона
+00:00 +4: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи создание, изменение, отметка и удаление
+00:00 +5: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи поиск и переключатель фильтруют список
+00:00 +6: /home/runner/work/flutter-e/flutter-e/test/unit/deadline_test.dart: поздний вечер и следующее утро — это один календарный день
+00:00 +7: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи ошибка базы: список с ошибкой, затем повтор
+00:00 +8: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи ошибка базы: список с ошибкой, затем повтор
+00:00 +9: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи ошибка базы: список с ошибкой, затем повтор
+00:00 +10: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи ошибка базы: список с ошибкой, затем повтор
+00:00 +11: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи ошибка базы: список с ошибкой, затем повтор
+00:00 +12: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи ошибка базы: список с ошибкой, затем повтор
+00:00 +13: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи неудачное сохранение возвращает false, список остаётся
+00:00 +14: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Задачи напоминания включаются и выключаются
+00:00 +15: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Праздники из API успешный ответ
+00:00 +16: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Праздники из API пустой ответ и ответ без тела
+00:00 +17: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Праздники из API нет сети: ошибка, а после повтора данные
+00:00 +18: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: Праздники из API нет сети, но есть сохранённая копия
+00:00 +19: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: язык, тема и напоминания восстанавливаются после запуска
+00:00 +20: /home/runner/work/flutter-e/flutter-e/test/unit/cubits_test.dart: токен устройства сохраняется в профиль
+00:00 +21: /home/runner/work/flutter-e/flutter-e/test/screenshots/screenshots_test.dart: (suite)
+  Skip: Запуск: flutter test --tags screenshots --run-skipped --update-goldens
+00:00 +21 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: форма входа проверяет поля
+00:01 +22 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: после входа открываются четыре вкладки
+00:02 +23 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: вкладка помнит поиск после переключения
+00:02 +24 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: новая задача появляется в списке
+00:03 +25 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: свайп удаляет задачу, «Вернуть» возвращает
+00:03 +26 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: язык меняется без перезапуска
+00:04 +27 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: профиль редактируется
+00:04 +28 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: нажатие на уведомление открывает задачу
+00:04 +29 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: вёрстка на узком экране: ru
+00:05 +30 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: вёрстка на узком экране: kk
+00:05 +31 ~1: /home/runner/work/flutter-e/flutter-e/test/widget/app_test.dart: вёрстка на узком экране: en
+00:05 +32 ~1: All tests passed!

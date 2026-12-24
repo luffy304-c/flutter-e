@@ -1,0 +1,14 @@
+Resolving dependencies...
+Downloading packages...
+  bloc 9.2.2 (9.2.3 available)
+  equatable 2.1.0 (3.0.0 available)
+  flutter_bloc 9.1.2 (9.1.4 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  petitparser 7.1.0 (7.3.0 available)
+  test_api 0.7.12 (0.7.16 available)
+  xml 7.1.0 (7.2.0 available)
+Got dependencies!
+7 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Analyzing flutter-e...                                          
+No issues found! (ran in 7.9s)
