@@ -135,15 +135,23 @@ void main() {
 
   Future<void> shoot(WidgetTester tester, String name) async {
     await tester.pumpAndSettle();
-    // Тесты рисуют тени чёрной рамкой, для снимков включаем настоящие.
-    debugDisableShadows = false;
-    await tester.binding.reassembleApplication();
-    await tester.pumpAndSettle();
     await expectLater(
       find.byType(MaterialApp),
       matchesGoldenFile('images/$name.png'),
     );
-    debugDisableShadows = true;
+  }
+
+  // Тесты рисуют тени чёрной рамкой. Для снимков включаем настоящие,
+  // а в конце возвращаем как было: этого требует сам Flutter.
+  void screenshots(String name, Future<void> Function(WidgetTester) body) {
+    testWidgets(name, (tester) async {
+      debugDisableShadows = false;
+      try {
+        await body(tester);
+      } finally {
+        debugDisableShadows = true;
+      }
+    });
   }
 
   Future<void> openTab(WidgetTester tester, int index) async {
@@ -151,7 +159,7 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  testWidgets('вход и регистрация', (tester) async {
+  screenshots('вход и регистрация', (tester) async {
     await open(tester, isSignedIn: false);
     await shoot(tester, '01_login');
     await tester.tap(find.text('Нет аккаунта? Зарегистрироваться'));
@@ -160,7 +168,7 @@ void main() {
     await shoot(tester, '03_validation');
   });
 
-  testWidgets('главная и задачи', (tester) async {
+  screenshots('главная и задачи', (tester) async {
     await open(tester);
     await shoot(tester, '04_home');
     await openTab(tester, 1);
@@ -171,7 +179,7 @@ void main() {
     await shoot(tester, '07_form');
   });
 
-  testWidgets('календарь и профиль', (tester) async {
+  screenshots('календарь и профиль', (tester) async {
     await open(tester);
     await openTab(tester, 2);
     await shoot(tester, '08_calendar');
@@ -181,20 +189,20 @@ void main() {
     await shoot(tester, '10_profile');
   });
 
-  testWidgets('тёмная тема, казахский, пустой список', (tester) async {
+  screenshots('тёмная тема, казахский, пустой список', (tester) async {
     await open(tester, theme: 'dark', language: 'kk');
     await shoot(tester, '11_home_dark_kk');
     await openTab(tester, 1);
     await shoot(tester, '12_tasks_dark_kk');
   });
 
-  testWidgets('английский профиль в тёмной теме', (tester) async {
+  screenshots('английский профиль в тёмной теме', (tester) async {
     await open(tester, theme: 'dark', language: 'en');
     await openTab(tester, 3);
     await shoot(tester, '13_profile_dark_en');
   });
 
-  testWidgets('пустое состояние', (tester) async {
+  screenshots('пустое состояние', (tester) async {
     await open(tester, data: const []);
     await shoot(tester, '14_empty');
   });

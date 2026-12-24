@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -51,12 +55,14 @@ jobs:
 
       - name: Тесты
         if: ${{ !cancelled() }}
+        timeout-minutes: 8
         run: |
           set -o pipefail
           flutter test --reporter expanded 2>&1 | tee out/3_test.log
 
       - name: Снимки экранов
         if: ${{ !cancelled() }}
+        timeout-minutes: 6
         run: |
           set -o pipefail
           flutter test --tags screenshots --run-skipped --update-goldens 2>&1 | tee out/4_screenshots.log

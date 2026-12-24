@@ -9,6 +9,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: true
+
 jobs:
   device:
     runs-on: ubuntu-latest
@@ -19,7 +23,10 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '21'
+          # 17 для сборки, 25 для эмуляторов Firebase.
+          java-version: |
+            25
+            17
 
       - uses: subosito/flutter-action@v2
         with:
@@ -58,7 +65,7 @@ jobs:
           script: |
             adb install -g build/app/outputs/flutter-apk/app-debug.apk
             adb logcat -c
-            firebase emulators:exec --only auth,firestore --project demo-uniplan "flutter drive --driver=test_driver/integration_test.dart --target=integration_test/scenario_test.dart --use-application-binary=build/app/outputs/flutter-apk/app-debug.apk --dart-define=USE_EMULATORS=true" > out/2_scenario.log 2>&1; code=$?; tail -60 out/2_scenario.log; adb logcat -d -v brief *:W flutter:V > out/3_logcat.log; adb exec-out screencap -p > out/device/last_frame.png; exit $code
+            export PATH="$JAVA_HOME_25_X64/bin:$PATH"; JAVA_HOME="$JAVA_HOME_25_X64" firebase emulators:exec --only auth,firestore --project demo-uniplan "flutter drive --driver=test_driver/integration_test.dart --target=integration_test/scenario_test.dart --use-application-binary=build/app/outputs/flutter-apk/app-debug.apk --dart-define=USE_EMULATORS=true" > out/2_scenario.log 2>&1; code=$?; tail -60 out/2_scenario.log; adb logcat -d -v brief *:W flutter:V > out/3_logcat.log; adb exec-out screencap -p > out/device/last_frame.png; exit $code
 
       - name: Сохранить результаты
         if: ${{ !cancelled() }}
