@@ -1,0 +1,4 @@
+tags:
+  screenshots:
+    # Снимки зависят от даты, поэтому в обычный прогон не входят.
+    skip: "Запуск: flutter test --tags screenshots --run-skipped --update-goldens"
