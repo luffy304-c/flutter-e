@@ -43,10 +43,7 @@ class ProfileCubit extends Cubit<ProfileState> {
     } catch (error) {
       if (!isClosed) {
         emit(
-          ProfileState(
-            profile: state.profile,
-            failure: AppFailure.from(error),
-          ),
+          ProfileState(profile: state.profile, failure: AppFailure.from(error)),
         );
       }
       return false;

@@ -20,7 +20,10 @@ void main() {
 
   test('поздний вечер и следующее утро — это один календарный день', () {
     expect(
-      calendarDaysBetween(DateTime(2026, 12, 24, 23), DateTime(2026, 12, 25, 1)),
+      calendarDaysBetween(
+        DateTime(2026, 12, 24, 23),
+        DateTime(2026, 12, 25, 1),
+      ),
       1,
     );
   });

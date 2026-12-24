@@ -160,7 +160,10 @@ void main() {
     test('напоминания включаются и выключаются', () async {
       final (cubit, app) = await open(
         await TestApp.create(
-          tasks: [makeTask(), makeTask(id: '2', isDone: true)],
+          tasks: [
+            makeTask(),
+            makeTask(id: '2', isDone: true),
+          ],
         ),
       );
       final l10n = lookupAppLocalizations(const Locale('ru'));

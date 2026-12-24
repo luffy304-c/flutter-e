@@ -15,7 +15,9 @@ void main() {
   Future<void> waitFor(WidgetTester tester, Finder finder) async {
     final end = DateTime.now().add(const Duration(seconds: 40));
     while (finder.evaluate().isEmpty) {
-      if (DateTime.now().isAfter(end)) throw TestFailure('Нет на экране: $finder');
+      if (DateTime.now().isAfter(end)) {
+        throw TestFailure('Нет на экране: $finder');
+      }
       await tester.pump(const Duration(milliseconds: 200));
     }
     // Ждём, пока закончатся анимации, но не дольше пары секунд.
@@ -97,7 +99,7 @@ void main() {
     await tap(tester, button('Сохранить'));
     await waitFor(tester, find.text('Лабораторная 7'));
     await shoot(tester, 'device_03_details');
-    await tester.pageBack();
+    await tap(tester, find.byType(BackButton));
     await waitFor(tester, find.byType(FloatingActionButton));
 
     // Отметка о выполнении.

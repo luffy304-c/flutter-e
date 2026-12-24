@@ -106,56 +106,56 @@ class _AuthScreenState extends State<AuthScreen> {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
-                        Row(
-                          children: [
-                            ClipRRect(
-                              borderRadius: BorderRadius.circular(14),
-                              child: Image.asset(
-                                'assets/icon/app_icon.png',
-                                width: 52,
-                                semanticLabel: l10n.appTitle,
+                          Row(
+                            children: [
+                              ClipRRect(
+                                borderRadius: BorderRadius.circular(14),
+                                child: Image.asset(
+                                  'assets/icon/app_icon.png',
+                                  width: 52,
+                                  semanticLabel: l10n.appTitle,
+                                ),
                               ),
+                              const Spacer(),
+                              const LanguagePicker(isShort: true),
+                            ],
+                          ),
+                          const SizedBox(height: 40),
+                          Text(
+                            _isRegister ? l10n.registerTitle : l10n.loginTitle,
+                            style: theme.textTheme.headlineMedium,
+                          ),
+                          const SizedBox(height: 8),
+                          Text(
+                            _isRegister
+                                ? l10n.registerSubtitle
+                                : l10n.loginSubtitle,
+                            style: theme.textTheme.bodyLarge?.copyWith(
+                              color: theme.colorScheme.onSurfaceVariant,
                             ),
-                            const Spacer(),
-                            const LanguagePicker(isShort: true),
-                          ],
-                        ),
-                        const SizedBox(height: 40),
-                        Text(
-                          _isRegister ? l10n.registerTitle : l10n.loginTitle,
-                          style: theme.textTheme.headlineMedium,
-                        ),
-                        const SizedBox(height: 8),
-                        Text(
-                          _isRegister
-                              ? l10n.registerSubtitle
-                              : l10n.loginSubtitle,
-                          style: theme.textTheme.bodyLarge?.copyWith(
-                            color: theme.colorScheme.onSurfaceVariant,
                           ),
-                        ),
-                        const SizedBox(height: 28),
-                        ..._buildFields(l10n),
-                        const SizedBox(height: 24),
-                        BusyButton(
-                          label: _isRegister
-                              ? l10n.createAccount
-                              : l10n.signIn,
-                          isBusy: state.isBusy,
-                          onPressed: _submit,
-                        ),
-                        const SizedBox(height: 8),
-                        TextButton(
-                          onPressed: state.isBusy ? null : _toggleMode,
-                          child: Text(
-                            _isRegister ? l10n.haveAccount : l10n.noAccount,
+                          const SizedBox(height: 28),
+                          ..._buildFields(l10n),
+                          const SizedBox(height: 24),
+                          BusyButton(
+                            label: _isRegister
+                                ? l10n.createAccount
+                                : l10n.signIn,
+                            isBusy: state.isBusy,
+                            onPressed: _submit,
                           ),
-                        ),
-                        if (!_isRegister)
+                          const SizedBox(height: 8),
                           TextButton(
-                            onPressed: state.isBusy ? null : _resetPassword,
-                            child: Text(l10n.forgotPassword),
+                            onPressed: state.isBusy ? null : _toggleMode,
+                            child: Text(
+                              _isRegister ? l10n.haveAccount : l10n.noAccount,
+                            ),
                           ),
+                          if (!_isRegister)
+                            TextButton(
+                              onPressed: state.isBusy ? null : _resetPassword,
+                              child: Text(l10n.forgotPassword),
+                            ),
                         ],
                       ),
                     ),

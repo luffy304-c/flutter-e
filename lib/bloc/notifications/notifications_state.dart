@@ -1,11 +1,7 @@
 import 'package:equatable/equatable.dart';
 
 class NotificationsState extends Equatable {
-  const NotificationsState({
-    this.isAllowed,
-    this.token,
-    this.openedTaskId,
-  });
+  const NotificationsState({this.isAllowed, this.token, this.openedTaskId});
 
   /// null, пока разрешение не спрашивали.
   final bool? isAllowed;

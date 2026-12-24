@@ -8,6 +8,7 @@ import '../bloc/tasks/tasks_state.dart';
 import '../l10n/app_localizations.dart';
 import '../utils/deadline.dart';
 import '../widgets/appear.dart';
+import '../widgets/card_header.dart';
 import '../widgets/state_view.dart';
 import '../widgets/task_card.dart';
 import '../widgets/week_load.dart';
@@ -161,25 +162,9 @@ class _ProgressCard extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         child: Column(
           children: [
-            Row(
-              children: [
-                Expanded(
-                  child: Text(
-                    l10n.progress,
-                    style: theme.textTheme.titleMedium,
-                  ),
-                ),
-                const SizedBox(width: 12),
-                Flexible(
-                  child: Text(
-                    l10n.progressValue(done, total),
-                    textAlign: TextAlign.end,
-                    style: theme.textTheme.bodyMedium?.copyWith(
-                      color: theme.colorScheme.onSurfaceVariant,
-                    ),
-                  ),
-                ),
-              ],
+            CardHeader(
+              title: l10n.progress,
+              value: l10n.progressValue(done, total),
             ),
             const SizedBox(height: 12),
             // Полоска плавно доезжает до нового значения.

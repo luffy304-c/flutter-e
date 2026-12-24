@@ -207,7 +207,9 @@ abstract final class AppTheme {
       ),
       segmentedButtonTheme: SegmentedButtonThemeData(
         style: ButtonStyle(
-          side: WidgetStatePropertyAll(BorderSide(color: colors.outlineVariant)),
+          side: WidgetStatePropertyAll(
+            BorderSide(color: colors.outlineVariant),
+          ),
           backgroundColor: WidgetStateProperty.resolveWith(
             (states) => states.contains(WidgetState.selected)
                 ? colors.primary
@@ -238,6 +240,5 @@ abstract final class AppTheme {
 }
 
 extension UrgencyTheme on BuildContext {
-  UrgencyColors get urgencyColors =>
-      Theme.of(this).extension<UrgencyColors>()!;
+  UrgencyColors get urgencyColors => Theme.of(this).extension<UrgencyColors>()!;
 }

@@ -70,10 +70,8 @@ class _UserScope extends StatelessWidget {
           ),
         ),
         BlocProvider(
-          create: (context) => ProfileCubit(
-            context.read<ProfileRepository>(),
-            userId: user.id,
-          ),
+          create: (context) =>
+              ProfileCubit(context.read<ProfileRepository>(), userId: user.id),
         ),
         BlocProvider(
           create: (context) => HolidaysCubit(

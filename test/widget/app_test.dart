@@ -26,7 +26,10 @@ void main() {
     await tester.tap(find.widgetWithText(FilledButton, 'Войти'));
     await tester.pumpAndSettle();
     expect(find.textContaining('name@mail.kz'), findsOneWidget);
-    expect(find.text('Пароль должен быть не короче 6 символов'), findsOneWidget);
+    expect(
+      find.text('Пароль должен быть не короче 6 символов'),
+      findsOneWidget,
+    );
   });
 
   testWidgets('после входа открываются четыре вкладки', (tester) async {

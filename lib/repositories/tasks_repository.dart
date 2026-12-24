@@ -44,10 +44,10 @@ class FirestoreTasksRepository implements TasksRepository {
 
   @override
   Future<void> setDone(String userId, String taskId, bool isDone) {
-    return _tasks(userId).doc(taskId).update({
-      'isDone': isDone,
-      'updatedAt': FieldValue.serverTimestamp(),
-    }).orQueuedOffline();
+    return _tasks(userId)
+        .doc(taskId)
+        .update({'isDone': isDone, 'updatedAt': FieldValue.serverTimestamp()})
+        .orQueuedOffline();
   }
 
   @override

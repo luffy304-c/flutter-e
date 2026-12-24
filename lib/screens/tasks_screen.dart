@@ -82,9 +82,8 @@ class _TasksScreenState extends State<TasksScreen> {
                       ButtonSegment(value: true, label: Text(l10n.done)),
                     ],
                     selected: {state.showDone},
-                    onSelectionChanged: (selection) => context
-                        .read<TasksCubit>()
-                        .setShowDone(selection.first),
+                    onSelectionChanged: (selection) =>
+                        context.read<TasksCubit>().setShowDone(selection.first),
                   ),
                 ),
               ),

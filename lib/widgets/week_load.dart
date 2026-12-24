@@ -3,6 +3,7 @@ import 'package:intl/intl.dart';
 
 import '../l10n/app_localizations.dart';
 import '../utils/app_theme.dart';
+import 'card_header.dart';
 
 /// Нагрузка на неделю: сколько листков лежит на каждом из семи дней.
 /// Сразу видно, где дедлайны собрались в кучу.
@@ -17,7 +18,6 @@ class WeekLoad extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final theme = Theme.of(context);
     final total = load.fold(0, (sum, count) => sum + count);
 
     return Card(
@@ -27,25 +27,9 @@ class WeekLoad extends StatelessWidget {
           children: [
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 4),
-              child: Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      l10n.weekLoad,
-                      style: theme.textTheme.titleMedium,
-                    ),
-                  ),
-                  const SizedBox(width: 12),
-                  Flexible(
-                    child: Text(
-                      l10n.deadlinesCount(total),
-                      textAlign: TextAlign.end,
-                      style: theme.textTheme.bodyMedium?.copyWith(
-                        color: theme.colorScheme.onSurfaceVariant,
-                      ),
-                    ),
-                  ),
-                ],
+              child: CardHeader(
+                title: l10n.weekLoad,
+                value: l10n.deadlinesCount(total),
               ),
             ),
             const SizedBox(height: 12),
@@ -106,11 +90,7 @@ class _DayColumn extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
                 if (sheets == 0)
-                  Container(
-                    width: 24,
-                    height: 2,
-                    color: colors.outlineVariant,
-                  ),
+                  Container(width: 24, height: 2, color: colors.outlineVariant),
                 for (var i = 0; i < sheets; i++)
                   // Листки ложатся в стопку снизу вверх.
                   TweenAnimationBuilder<double>(

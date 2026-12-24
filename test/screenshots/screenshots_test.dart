@@ -4,7 +4,6 @@ library;
 import 'dart:io';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:uniplan/models/holiday.dart';
@@ -65,30 +64,79 @@ void main() {
   }
 
   final tasks = [
-    task('0', 'Сдать эссе по медиаплану', 'Маркетинг', TaskType.homework,
-        at(-2, 18)),
-    task('1', 'Лабораторная 6: индексы', 'Базы данных', TaskType.lab,
-        at(1, 23, 59),
-        priority: TaskPriority.high,
-        description:
-            'Построить индексы для трёх запросов и сравнить планы выполнения. '
-            'Отчёт в PDF, скриншоты EXPLAIN обязательны.'),
-    task('2', 'Подготовить слайды к защите', 'Flutter', TaskType.project,
-        at(3, 12),
-        priority: TaskPriority.high),
-    task('3', 'Решить задачи 14–20', 'Статистика', TaskType.homework,
-        at(3, 20)),
-    task('4', 'Экзамен', 'Бизнес-анализ', TaskType.exam, at(3, 9),
-        priority: TaskPriority.high),
+    task(
+      '0',
+      'Сдать эссе по медиаплану',
+      'Маркетинг',
+      TaskType.homework,
+      at(-2, 18),
+    ),
+    task(
+      '1',
+      'Лабораторная 6: индексы',
+      'Базы данных',
+      TaskType.lab,
+      at(1, 23, 59),
+      priority: TaskPriority.high,
+      description:
+          'Построить индексы для трёх запросов и сравнить планы выполнения. '
+          'Отчёт в PDF, скриншоты EXPLAIN обязательны.',
+    ),
+    task(
+      '2',
+      'Подготовить слайды к защите',
+      'Flutter',
+      TaskType.project,
+      at(3, 12),
+      priority: TaskPriority.high,
+    ),
+    task(
+      '3',
+      'Решить задачи 14–20',
+      'Статистика',
+      TaskType.homework,
+      at(3, 20),
+    ),
+    task(
+      '4',
+      'Экзамен',
+      'Бизнес-анализ',
+      TaskType.exam,
+      at(3, 9),
+      priority: TaskPriority.high,
+    ),
     task('5', 'Прочитать главу 4', 'Менеджмент', TaskType.other, at(5, 21)),
-    task('6', 'Курсовая, первая глава', 'Экономика', TaskType.project,
-        at(16, 23, 59)),
-    task('7', 'Конспект лекции', 'Менеджмент', TaskType.homework, at(-3, 12),
-        isDone: true),
-    task('8', 'Лабораторная 5', 'Базы данных', TaskType.lab, at(-5, 12),
-        isDone: true),
-    task('9', 'Тест по модулю 2', 'Статистика', TaskType.exam, at(-7, 12),
-        isDone: true),
+    task(
+      '6',
+      'Курсовая, первая глава',
+      'Экономика',
+      TaskType.project,
+      at(16, 23, 59),
+    ),
+    task(
+      '7',
+      'Конспект лекции',
+      'Менеджмент',
+      TaskType.homework,
+      at(-3, 12),
+      isDone: true,
+    ),
+    task(
+      '8',
+      'Лабораторная 5',
+      'Базы данных',
+      TaskType.lab,
+      at(-5, 12),
+      isDone: true,
+    ),
+    task(
+      '9',
+      'Тест по модулю 2',
+      'Статистика',
+      TaskType.exam,
+      at(-7, 12),
+      isDone: true,
+    ),
   ]..sort((a, b) => a.deadline.compareTo(b.deadline));
 
   final year = DateTime.now().year;
@@ -99,11 +147,7 @@ void main() {
       (3, 21, 'Наурыз мейрамы', 'Nauryz'),
       (12, 16, 'Тәуелсіздік күні', 'Independence Day'),
     ])
-      Holiday(
-        date: DateTime(year, month, day),
-        localName: local,
-        name: name,
-      ),
+      Holiday(date: DateTime(year, month, day), localName: local, name: name),
   ];
 
   Future<void> open(

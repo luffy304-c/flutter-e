@@ -159,115 +159,115 @@ class _TaskFormScreenState extends State<TaskFormScreen> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-            TextFormField(
-              controller: _title,
-              autofocus: widget.task == null,
-              maxLength: 100,
-              textCapitalization: TextCapitalization.sentences,
-              textInputAction: TextInputAction.next,
-              decoration: InputDecoration(
-                labelText: l10n.taskTitle,
-                counterText: '',
+              TextFormField(
+                controller: _title,
+                autofocus: widget.task == null,
+                maxLength: 100,
+                textCapitalization: TextCapitalization.sentences,
+                textInputAction: TextInputAction.next,
+                decoration: InputDecoration(
+                  labelText: l10n.taskTitle,
+                  counterText: '',
+                ),
+                validator: (value) => Validators.required(value, l10n),
               ),
-              validator: (value) => Validators.required(value, l10n),
-            ),
-            const SizedBox(height: 12),
-            TextFormField(
-              controller: _subject,
-              maxLength: 60,
-              textCapitalization: TextCapitalization.sentences,
-              textInputAction: TextInputAction.next,
-              decoration: InputDecoration(
-                labelText: l10n.subject,
-                counterText: '',
+              const SizedBox(height: 12),
+              TextFormField(
+                controller: _subject,
+                maxLength: 60,
+                textCapitalization: TextCapitalization.sentences,
+                textInputAction: TextInputAction.next,
+                decoration: InputDecoration(
+                  labelText: l10n.subject,
+                  counterText: '',
+                ),
+                validator: (value) => Validators.required(value, l10n),
               ),
-              validator: (value) => Validators.required(value, l10n),
-            ),
-            const SizedBox(height: 24),
-            _Label(l10n.deadline),
-            Row(
-              children: [
-                Expanded(
-                  flex: 3,
-                  child: OutlinedButton.icon(
-                    icon: const Icon(Icons.calendar_today_rounded, size: 18),
-                    label: Text(
-                      DateFormat.yMMMd(languageCode).format(_deadline),
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
+              const SizedBox(height: 24),
+              _Label(l10n.deadline),
+              Row(
+                children: [
+                  Expanded(
+                    flex: 3,
+                    child: OutlinedButton.icon(
+                      icon: const Icon(Icons.calendar_today_rounded, size: 18),
+                      label: Text(
+                        DateFormat.yMMMd(languageCode).format(_deadline),
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                      ),
+                      onPressed: _pickDate,
                     ),
-                    onPressed: _pickDate,
                   ),
-                ),
-                const SizedBox(width: 10),
-                Expanded(
-                  flex: 2,
-                  child: OutlinedButton.icon(
-                    icon: const Icon(Icons.schedule_rounded, size: 18),
-                    label: Text(DateFormat.Hm().format(_deadline)),
-                    onPressed: _pickTime,
+                  const SizedBox(width: 10),
+                  Expanded(
+                    flex: 2,
+                    child: OutlinedButton.icon(
+                      icon: const Icon(Icons.schedule_rounded, size: 18),
+                      label: Text(DateFormat.Hm().format(_deadline)),
+                      onPressed: _pickTime,
+                    ),
                   ),
-                ),
-              ],
-            ),
-            if (_showDeadlineError && _isDeadlineInvalid)
-              Padding(
-                padding: const EdgeInsets.only(top: 8, left: 4),
-                child: Text(
-                  l10n.validationDeadlinePast,
-                  style: theme.textTheme.bodySmall?.copyWith(
-                    color: theme.colorScheme.error,
-                  ),
-                ),
+                ],
               ),
-            const SizedBox(height: 24),
-            _Label(l10n.taskType),
-            Wrap(
-              spacing: 8,
-              runSpacing: 4,
-              children: [
-                for (final type in TaskType.values)
-                  ChoiceChip(
-                    label: Text(type.label(l10n)),
-                    selected: _type == type,
-                    showCheckmark: false,
-                    onSelected: (_) => setState(() => _type = type),
+              if (_showDeadlineError && _isDeadlineInvalid)
+                Padding(
+                  padding: const EdgeInsets.only(top: 8, left: 4),
+                  child: Text(
+                    l10n.validationDeadlinePast,
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: theme.colorScheme.error,
+                    ),
                   ),
-              ],
-            ),
-            const SizedBox(height: 20),
-            _Label(l10n.priority),
-            SizedBox(
-              width: double.infinity,
-              child: SegmentedButton<TaskPriority>(
-                showSelectedIcon: false,
-                segments: [
-                  for (final priority in TaskPriority.values)
-                    ButtonSegment(
-                      value: priority,
-                      label: Text(priority.label(l10n)),
+                ),
+              const SizedBox(height: 24),
+              _Label(l10n.taskType),
+              Wrap(
+                spacing: 8,
+                runSpacing: 4,
+                children: [
+                  for (final type in TaskType.values)
+                    ChoiceChip(
+                      label: Text(type.label(l10n)),
+                      selected: _type == type,
+                      showCheckmark: false,
+                      onSelected: (_) => setState(() => _type = type),
                     ),
                 ],
-                selected: {_priority},
-                onSelectionChanged: (selection) =>
-                    setState(() => _priority = selection.first),
               ),
-            ),
-            const SizedBox(height: 24),
-            TextFormField(
-              controller: _description,
-              minLines: 3,
-              maxLines: 8,
-              maxLength: 1000,
-              textCapitalization: TextCapitalization.sentences,
-              decoration: InputDecoration(
-                labelText: l10n.description,
-                alignLabelWithHint: true,
-                counterText: '',
+              const SizedBox(height: 20),
+              _Label(l10n.priority),
+              SizedBox(
+                width: double.infinity,
+                child: SegmentedButton<TaskPriority>(
+                  showSelectedIcon: false,
+                  segments: [
+                    for (final priority in TaskPriority.values)
+                      ButtonSegment(
+                        value: priority,
+                        label: Text(priority.label(l10n)),
+                      ),
+                  ],
+                  selected: {_priority},
+                  onSelectionChanged: (selection) =>
+                      setState(() => _priority = selection.first),
+                ),
               ),
-            ),
-            const SizedBox(height: 24),
-            BusyButton(label: l10n.save, isBusy: _isSaving, onPressed: _save),
+              const SizedBox(height: 24),
+              TextFormField(
+                controller: _description,
+                minLines: 3,
+                maxLines: 8,
+                maxLength: 1000,
+                textCapitalization: TextCapitalization.sentences,
+                decoration: InputDecoration(
+                  labelText: l10n.description,
+                  alignLabelWithHint: true,
+                  counterText: '',
+                ),
+              ),
+              const SizedBox(height: 24),
+              BusyButton(label: l10n.save, isBusy: _isSaving, onPressed: _save),
             ],
           ),
         ),

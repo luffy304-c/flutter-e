@@ -43,7 +43,7 @@
   "progress": "Орындалуы",
   "progressValue": "{total} ішінен {done} орындалды",
   "upcomingDeadlines": "Жақын дедлайндар",
-  "allTasks": "Барлық тапсырма",
+  "allTasks": "Барлығы",
   "noDeadlinesTitle": "Дедлайн жоқ",
   "noDeadlinesText": "Алғашқы тапсырманы қос, оның мерзімі осында шығады",
   "active": "Белсенді",
