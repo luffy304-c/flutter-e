@@ -16,6 +16,16 @@
 - Казахский, русский и английский языки, светлая и тёмная тема.
 - Профиль с именем и группой.
 
+## Экраны
+
+| Главная | Задачи | Календарь | Профиль |
+|---|---|---|---|
+| ![Главная](docs/screenshots/home.png) | ![Задачи](docs/screenshots/tasks.png) | ![Календарь](docs/screenshots/calendar.png) | ![Профиль](docs/screenshots/profile.png) |
+
+| Вход | Задача | Форма | Казахский, тёмная тема |
+|---|---|---|---|
+| ![Вход](docs/screenshots/login.png) | ![Задача](docs/screenshots/details.png) | ![Форма](docs/screenshots/form.png) | ![Казахский, тёмная тема](docs/screenshots/tasks_dark_kk.png) |
+
 ## Технологии
 
 | Задача | Решение |
@@ -70,7 +80,7 @@ dart run build_runner build
 flutter run
 ```
 
-Тесты: `flutter test`
+Тесты: `flutter test`. Сквозной сценарий на эмуляторе с локальным Firebase описан в `.github/workflows/device.yml` и запускается при каждом изменении.
 
 APK: `flutter build apk --release`
 
