@@ -12,7 +12,6 @@ import '../utils/task_labels.dart';
 import '../widgets/appear.dart';
 import '../widgets/state_view.dart';
 import '../widgets/task_card.dart';
-import 'task_form_screen.dart';
 
 /// Все задачи: поиск, активные и сделанные, группы по срочности.
 class TasksScreen extends StatefulWidget {
@@ -42,12 +41,6 @@ class _TasksScreenState extends State<TasksScreen> {
 
     return Scaffold(
       appBar: AppBar(title: Text(l10n.tabTasks)),
-      floatingActionButton: FloatingActionButton.extended(
-        heroTag: 'add-task',
-        icon: const Icon(Icons.add_rounded),
-        label: Text(l10n.addTask),
-        onPressed: () => TaskFormScreen.open(context),
-      ),
       body: BlocBuilder<TasksCubit, TasksState>(
         builder: (context, state) {
           return Column(

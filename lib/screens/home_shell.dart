@@ -13,6 +13,7 @@ import 'calendar_screen.dart';
 import 'dashboard_screen.dart';
 import 'profile_screen.dart';
 import 'task_details_screen.dart';
+import 'task_form_screen.dart';
 import 'tasks_screen.dart';
 
 /// Каркас приложения: нижняя навигация и четыре вкладки.
@@ -107,6 +108,15 @@ class _HomeShellState extends State<HomeShell> {
             const ProfileScreen(),
           ],
         ),
+        // Кнопка живёт здесь, а не в TasksScreen: так сообщения внизу экрана
+        // показываются над ней и не закрывают её.
+        floatingActionButton: _currentIndex == _tasksTab
+            ? FloatingActionButton.extended(
+                icon: const Icon(Icons.add_rounded),
+                label: Text(l10n.addTask),
+                onPressed: () => TaskFormScreen.open(context),
+              )
+            : null,
         bottomNavigationBar: NavigationBar(
           selectedIndex: _currentIndex,
           onDestinationSelected: _openTab,
